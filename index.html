@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M. Gayatri Devi | Portfolio</title>
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* ====== COLORS & BODY ====== */
+body{
+  background:white;
+  color:#222;
+  transition:0.4s ease;
+}
+
+.dark-mode{
+  background:#1a0033;   /* Dark Purple */
+  color:white;
+}
+
+/* ====== HEADER ====== */
+header{
+  background:linear-gradient(135deg,#5a009d,#ff3cac);
+  padding:18px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:white;
+  flex-wrap:wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header h1{
+  font-size:28px;
+}
+
+nav a{
+  margin:0 10px;
+  color:white;
+  font-weight:500;
+  text-decoration:none;
+  padding:6px 10px;
+  border-radius:6px;
+  transition:0.3s;
+}
+
+nav a:hover{
+  background:white;
+  color:#5a009d;
+}
+
+/* ====== PROFILE SECTION ====== */
+.profile{
+  text-align:center;
+  padding:40px 20px;
+  background:linear-gradient(135deg,#7e12cc,#ff8bd0);
+  transition:0.5s;
+}
+
+.profile img{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid white;
+  transition:0.3s;
+}
+
+.profile img:hover{
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #ff8bd0;
+}
+
+.profile h2{
+  color:white;
+  margin-top:10px;
+  font-size:28px;
+}
+
+.resume-btn{
+  margin-top:15px;
+  padding:10px 20px;
+  background:white;
+  color:#5a009d;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.resume-btn:hover{
+  background:#ff8bd0;
+  color:white;
+}
+
+.social-links{
+  margin-top:20px;
+}
+
+.social-links a{
+  display:inline-block;
+  margin:8px;
+  text-decoration:none;
+  padding:10px 18px;
+  background:#5a009d;
+  color:white;
+  border-radius:8px;
+  font-weight:500;
+  transition:0.3s;
+}
+
+.social-links a:hover{
+  background:#ff3cac;
+  color:white;
+}
+
+/* ====== SECTION STYLES ====== */
+.section{
+  padding:40px;
+  scroll-margin-top: 80px;
+}
+
+.section h3{
+  color:#5a009d;
+  font-size:22px;
+  margin-bottom:15px;
+  transition:0.3s;
+}
+
+.dark-mode h3{
+  color:#ff8bd0;
+}
+
+.card{
+  background:#f8f0ff;
+  padding:20px;
+  border-radius:12px;
+  margin-top:15px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  transition:0.4s ease;
+  cursor:pointer;
+}
+
+.card:hover{
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(255, 60, 172,0.6);
+}
+
+.dark-mode .card{
+  background:#2b0055;
+  color:white;
+  box-shadow:0 4px 10px rgba(255,255,255,0.08);
+}
+
+.card ul{
+  margin-left:20px;
+  margin-top:10px;
+}
+
+.card i{
+  color:#5a009d;
+  margin-right:8px;
+  transition:0.3s;
+}
+
+.card i:hover{
+  color:#ff3cac;
+}
+
+/* ====== SKILLS BAR ====== */
+.skill-bar{
+  margin:15px 0;
+}
+
+.skill-bar span{
+  display:block;
+  font-weight:500;
+  margin-bottom:5px;
+}
+
+.skill-bar div{
+  height:12px;
+  background:#ddd;
+  border-radius:8px;
+  overflow:hidden;
+}
+
+.skill-bar div div{
+  height:100%;
+  width:0;
+  background:#5a009d;
+  border-radius:8px;
+  transition:1s;
+}
+
+.dark-mode .skill-bar div div{
+  background:#ff8bd0;
+}
+
+/* ====== TESTIMONIALS ====== */
+.testimonial{
+  background:#fff0ff;
+  padding:20px;
+  margin-top:15px;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  transition:0.4s;
+}
+
+.dark-mode .testimonial{
+  background:#2b0055;
+  color:white;
+}
+
+/* ====== FOOTER ====== */
+footer{
+  text-align:center;
+  padding:12px;
+  background:linear-gradient(135deg,#5a009d,#ff3cac);
+  color:white;
+  font-weight:600;
+  margin-top:20px;
+  transition:0.3s;
+}
+
+/* ====== RESPONSIVE ====== */
+@media(max-width:600px){
+  header h1{font-size:22px;}
+  .profile h2{font-size:22px;}
+  nav{margin-top:10px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>⭐ M. Gayatri Devi</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About Me</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#internships">Internships</a>
+<a href="#projects">Projects</a>
+<a href="#testimonials">Testimonials</a>
+<a href="#achievements">Achievements</a>
+<a href="#certificates">Certificates</a>
+<a href="#contact">Contact</a>
+</nav>
+<button class="theme-toggle" onclick="toggleTheme()">🌙 Mode</button>
+</header>
+
+<!-- ====== HOME / PROFILE ====== -->
+<section class="profile" id="home">
+<img src="https://via.placeholder.com/140" alt="Profile Photo">
+<h2>CSE Student | UI/UX Designer | Web Developer</h2>
+<button class="resume-btn">📄 Download Resume</button>
+<div class="social-links">
+<a href="https://www.linkedin.com/in/gayatri-madaka-67515b2a1" target="_blank"><i class="fab fa-linkedin"></i>LinkedIn</a>
+<a href="https://github.com/madaka-Gayatri-Devi" target="_blank"><i class="fab fa-github"></i>GitHub</a>
+</div>
+</section>
+
+<!-- ====== ABOUT ME ====== -->
+<section class="section" id="about">
+<h3>👩‍💼 About Me</h3>
+<div class="card">
+<p>I am a CSE student and passionate UI/UX designer with experience in web development and AI projects. I specialize in creating user-centered designs and building responsive, scalable applications. My goal is to merge technology with creativity to deliver impactful digital experiences.</p>
+</div>
+</section>
+
+<!-- ====== EDUCATION ====== -->
+<section class="section" id="education">
+<h3>📚 Education</h3>
+<div class="card">
+<ul>
+<li><i class="fas fa-graduation-cap"></i><b>B.Tech - CSE</b> – Gouthami Institute of Technology – <b>85%</b></li>
+<li><i class="fas fa-graduation-cap"></i><b>Intermediate (MPC)</b> – Sree Geetham Girls Junior College – <b>90%</b></li>
+<li><i class="fas fa-graduation-cap"></i><b>SSC</b> – Zilla Parishath High School – <b>97%</b></li>
+</ul>
+</div>
+</section>
+<!-- ====== CERTIFICATES ====== -->
+<section class="section" id="certificates">
+<h3>🎓 Certificates</h3>
+<div class="card">
+<ul>
+<li>Artificial Intelligence – iStop</li>
+<li>Java Programming – PrepInsta</li>
+<li>Cloud Computing – Microsoft Azure</li>
+<li>Computer Networking – PrepInsta</li>
+</ul>
+</div>
+</section>
+
+<!-- ====== SKILLS ====== -->
+<section class="section" id="skills">
+<h3>💻 Skills</h3>
+<div class="card">
+<div class="skill-bar">
+<span>Programming (C, Python, Java)</span>
+<div><div style="width:90%"></div></div>
+</div>
+<div class="skill-bar">
+<span>Frontend (HTML, CSS, JS)</span>
+<div><div style="width:85%"></div></div>
+</div>
+<div class="skill-bar">
+<span>UI/UX Design</span>
+<div><div style="width:95%"></div></div>
+</div>
+<div class="skill-bar">
+<span>Soft Skills</span>
+<div><div style="width:90%"></div></div>
+</div>
+</div>
+</section>
+
+<!-- ====== INTERNSHIPS ====== -->
+<section class="section" id="internships">
+<h3>🧑‍💼 Internship Experience</h3>
+
+<div class="card">
+<ul>
+<li><i class="fas fa-robot"></i><b>AI Internship – iStop</b> (May 2024 – July 2024)</li>
+<li>Learned fundamentals of AI and real-time use cases.</li>
+<li>Worked on Python libraries for data preprocessing and ML models.</li>
+<li>Built mini projects on prediction and classification.</li>
+<li>Hands-on experience with ML workflows.</li>
+</ul>
+</div>
+
+<div class="card">
+<ul>
+<li><i class="fas fa-brain"></i><b>GenAI Internship – Nexthub Technologies</b> (May 2025 – Aug 2025)</li>
+<li>Implemented prompt engineering techniques.</li>
+<li>Used Hugging Face models for text & image generation.</li>
+<li>Explored GAN-based creative content.</li>
+<li>Built mini GenAI projects and documented findings.</li>
+</ul>
+</div>
+</section>
+
+<!-- ====== PROJECTS ====== -->
+<section class="section" id="projects">
+<h3>🚀 Projects</h3>
+
+<div class="card">
+<ul>
+<li><b>Simplified Travel Planning Website</b></li>
+<li>User-friendly travel planning interface</li>
+<li>Responsive design for all devices</li>
+<li>Clean UI with HTML, CSS, JS</li>
+<li>Supports itinerary creation</li>
+</ul>
+</div>
+
+<div class="card">
+<ul>
+<li><b>Hostel Management UI/UX System</b></li>
+<li>Complete hostel flow in Figma</li>
+<li>Login, booking, admin dashboards</li>
+<li>Mobile-responsive layouts</li>
+<li>Clean UI components</li>
+</ul>
+</div>
+
+<div class="card">
+<ul>
+<li><b>Online Resume Builder</b></li>
+<li>Dynamic resume generation using JS</li>
+<li>Multiple downloadable templates</li>
+<li>User-friendly interface</li>
+<li>Easy customization options</li>
+</ul>
+</div>
+
+<div class="card">
+<ul>
+<li><b>Text-to-Image Generator</b></li>
+<li>Python + Hugging Face</li>
+<li>Generated AI images through prompts</li>
+<li>Explored GAN & Stable Diffusion</li>
+<li>Creative image output system</li>
+</ul>
+</div>
+</section>
+
+
+
+<!-- ====== ACHIEVEMENTS ====== -->
+<section class="section" id="achievements">
+<h3>🏆 Achievements</h3>
+<div class="card">
+<ul>
+<li>Participated in National Level Yukti Innovation Challenge</li>
+<li>Submitted idea <b>“Career Path Guidance App”</b> and got selected</li>
+<li>Focused on personalized career guidance and skill mapping</li>
+<li>Presented prototype flow and UI/UX structure</li>
+</ul>
+</div>
+</section>
+
+
+
+<!-- ====== CONTACT ====== -->
+<section class="section" id="contact">
+<h3>📩 Contact Me</h3>
+<div class="card">
+<form action="https://formspree.io/f/mgvggnpv" method="POST">
+<input type="text" name="name" placeholder="Enter Your Name" required>
+<input type="email" name="email" placeholder="Enter Your Email" required>
+<textarea name="message" placeholder="Write Your Message" rows="3" required></textarea>
+<button type="submit" class="resume-btn">Send Message 🚀</button>
+</form>
+</div>
+</section>
+
+<footer>
+© 2025 | Designed by M. Gayatri Devi 💜
+</footer>
+
+<script>
+function toggleTheme(){
+  document.body.classList.toggle("dark-mode");
+}
+
+// Animate skill bars
+window.addEventListener('scroll', function(){
+  const bars = document.querySelectorAll('.skill-bar div div');
+  bars.forEach(bar => {
+    bar.style.width = bar.getAttribute('style').split('width:')[1];
+  });
+});
+</script>
+
+</body>
+</html>
